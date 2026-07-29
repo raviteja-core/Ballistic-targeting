@@ -73,4 +73,3 @@ built, not just what you built:
 - `Projectile.h/.cpp` — ballistic velocity math + damage on hit
 - `BaseEnemy.h/.cpp` — hand-rolled FSM enemy
 
-See `SETUP_GUIDE.md` for the hour-by-hour plan to get this running today.
