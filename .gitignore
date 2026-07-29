@@ -6,3 +6,80 @@ DerivedDataCache/
 *.sln
 *.slnx
 *.vcxproj*
+Content/
+# Visual Studio
+.vs/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.user
+*.userprefs
+
+# Rider
+.idea/
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+
+# Build folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Unreal Engine generated files
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Unreal project files
+*.xcodeproj
+*.xcworkspace
+*.sln
+
+# Logs
+*.log
+
+# Crash reports
+*.dmp
+
+# Autosaves
+Saved/Autosaves/
+Saved/Backup/
+
+# Packaged builds
+WindowsNoEditor/
+LinuxNoEditor/
+MacNoEditor/
+
+# Temporary files
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Ignore local environment files
+.env
+.env.*
+
+# Ignore compiled shaders and caches
+DerivedDataCache/
+
+# Ignore plugin binaries but keep source
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
